@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 60" width="840" height="60" role="img" aria-label="Race Strategy">
+<path d="M14 10H64L48 46H-2Z" fill="#FF1801"/><text x="31" y="36" font-family="'Barlow Condensed','Roboto Condensed','Arial Narrow',sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-style="italic">03</text><text x="80" y="39" font-family="'Barlow Condensed','Roboto Condensed','Arial Narrow',sans-serif" font-size="32" font-weight="800" fill="#F5F5F6" text-anchor="start" font-style="italic" letter-spacing="2">RACE STRATEGY</text><rect x="80" y="50" width="60" height="3" fill="#FF1801"><animate attributeName="width" values="40;120;40" dur="4s" repeatCount="indefinite"/></rect>
+</svg>
